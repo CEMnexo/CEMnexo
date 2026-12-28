@@ -5,7 +5,7 @@ Estudante de Engenharia de Software no Centro Universitário FAG, apaixonado por
 ---
 
 ### 🚀 Sobre Mim
-- 🎓 Cursando o 4º período de **Engenharia de Software** (Previsão: 2028).
+- 🎓 Cursando o 9º período de **Engenharia de Software** (Previsão: 2028).
 - 🛠️ Formado em **Ensino Médio Técnico em Informática (TI)** pelo SESI/SENAI.
 - 🤖 Participei ativamente por 3 anos da **FLL (FIRST Lego League)** programando e desenvolvendo robôs.
 - ⚡ Desenvolvi um projeto científico de uma **Bobina de Tesla** ("Circuito WiFi") focado em transmissão de energia sem fios.
