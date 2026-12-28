@@ -30,4 +30,4 @@ Atualmente estou focado em construir meus primeiros projetos autorais em Java e 
 
 ### 📫 Vamos nos conectar?
 - **LinkedIn:** [linkedin.com/in/carlos-eduardo-martini-a9294b280](https://www.linkedin.com/in/carlos-eduardo-martini-a9294b280/)
-- **E-mail:** mardu.acont@gmail.com
+- **E-mail:** cemartini.mail@gmail.com
